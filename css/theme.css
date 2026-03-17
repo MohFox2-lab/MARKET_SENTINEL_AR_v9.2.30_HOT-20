@@ -1,0 +1,17 @@
+/* Theme adjustments if needed beyond Tailwind */
+.tab-btn { transition: all 0.2s; }
+.tab-btn.active { color: #3b82f6; border-bottom: 2px solid #3b82f6; }
+.view-section { display: none; }
+.view-section.active { display: block; animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@media print {
+    .no-print { display: none !important; }
+    header { display: none !important; }
+    body { background: white !important; }
+    #view-dashboard, #view-data { display: none !important; }
+    #view-details { display: block !important; }
+}
+
+body { font-size: 12px; }
+#details-subtabs button, .details-section button { transition: all .2s ease; }
+#trade-guidance-summary button, #d-trade button { color: #1d4ed8; }

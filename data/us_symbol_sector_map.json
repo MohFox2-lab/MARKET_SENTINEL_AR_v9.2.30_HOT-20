@@ -1,0 +1,52 @@
+{
+  "AAPL": {
+    "sector": "Technology",
+    "sector_ar": "التقنية",
+    "etf": "XLK"
+  },
+  "MSFT": {
+    "sector": "Technology",
+    "sector_ar": "التقنية",
+    "etf": "XLK"
+  },
+  "NVDA": {
+    "sector": "Technology",
+    "sector_ar": "التقنية",
+    "etf": "XLK"
+  },
+  "JNJ": {
+    "sector": "Healthcare",
+    "sector_ar": "الرعاية الصحية",
+    "etf": "XLV"
+  },
+  "PFE": {
+    "sector": "Healthcare",
+    "sector_ar": "الرعاية الصحية",
+    "etf": "XLV"
+  },
+  "UNH": {
+    "sector": "Healthcare",
+    "sector_ar": "الرعاية الصحية",
+    "etf": "XLV"
+  },
+  "JPM": {
+    "sector": "Financials",
+    "sector_ar": "المالية",
+    "etf": "XLF"
+  },
+  "XOM": {
+    "sector": "Energy",
+    "sector_ar": "الطاقة",
+    "etf": "XLE"
+  },
+  "BA": {
+    "sector": "Industrials",
+    "sector_ar": "الصناعة",
+    "etf": "XLI"
+  },
+  "WOK": {
+    "sector": "Healthcare",
+    "sector_ar": "الرعاية الصحية",
+    "etf": "XLV"
+  }
+}

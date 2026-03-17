@@ -1,0 +1,46 @@
+{
+  "Technology": {
+    "label_ar": "التقنية",
+    "etf": "XLK"
+  },
+  "Healthcare": {
+    "label_ar": "الرعاية الصحية",
+    "etf": "XLV"
+  },
+  "Financials": {
+    "label_ar": "المالية",
+    "etf": "XLF"
+  },
+  "Energy": {
+    "label_ar": "الطاقة",
+    "etf": "XLE"
+  },
+  "Industrials": {
+    "label_ar": "الصناعة",
+    "etf": "XLI"
+  },
+  "Materials": {
+    "label_ar": "المواد الأساسية",
+    "etf": "XLB"
+  },
+  "Consumer Discretionary": {
+    "label_ar": "الاستهلاكي الكمالي",
+    "etf": "XLY"
+  },
+  "Consumer Staples": {
+    "label_ar": "الاستهلاكي الأساسي",
+    "etf": "XLP"
+  },
+  "Utilities": {
+    "label_ar": "المرافق",
+    "etf": "XLU"
+  },
+  "Real Estate": {
+    "label_ar": "العقارات",
+    "etf": "XLRE"
+  },
+  "Communication Services": {
+    "label_ar": "خدمات الاتصال",
+    "etf": "XLC"
+  }
+}
